@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "course": "示例课程",
+  "batch": "练习示例",
+  "reports": [
+    {"name":"示例甲","state":"已提交","before":80,"leftBefore":3,"answered":10,"total":10,"score":95,"best":95,"left":2},
+    {"name":"示例乙","state":"已提交","before":90,"leftBefore":2,"answered":8,"total":8,"score":84,"best":90,"left":1},
+    {"name":"示例丙","state":"待核验","before":75,"leftBefore":4,"answered":12,"total":12},
+    {"name":"示例丁","state":"待处理"}
+  ]
+}

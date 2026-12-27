@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信网页学习助手"
+  short_description: "在电脑版微信中逐题读取课程报告，核对漏答、恢复进度并汇总成绩"
+  default_prompt: "请用 $wechat-study-helper 核对微信里打开的课程报告，列出已完成和待处理的项目，先不要开始或提交报告。"
